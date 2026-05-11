@@ -1,0 +1,199 @@
+/* =========================
+   AUTH CARD
+========================= */
+
+.auth {
+  width: 100%;
+  max-width: 420px;
+
+  margin: 5rem auto;
+  padding: 2rem;
+
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.25),
+    0 4px 10px rgba(0, 0, 0, 0.1);
+
+  text-align: center;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.auth:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 14px 40px rgba(0, 0, 0, 0.3),
+    0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   FORM CONTROL
+========================= */
+
+.control {
+  margin-bottom: 1.25rem;
+  text-align: left;
+}
+
+.control label {
+  display: block;
+
+  margin-bottom: 0.6rem;
+
+  font-size: 0.85rem;
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  color: #d1d1d1;
+
+  text-transform: uppercase;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.control input {
+  width: 100%;
+
+  padding: 0.9rem 1rem;
+
+  border-radius: 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  background-color: rgba(255, 255, 255, 0.06);
+
+  color: white;
+
+  font-size: 1rem;
+
+  outline: none;
+
+  transition:
+    border-color 0.3s ease,
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.control input::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.control input:focus {
+  border-color: #7c3aed;
+
+  background-color: rgba(255, 255, 255, 0.08);
+
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.2);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .auth {
+    width: 92%;
+
+    margin: 3.5rem auto;
+
+    padding: 1.6rem;
+  }
+
+  .control input {
+    padding: 0.85rem 0.95rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .auth {
+    width: calc(100% - 1rem);
+
+    margin: 1.5rem auto;
+
+    padding: 1.25rem;
+
+    border-radius: 18px;
+  }
+
+  .control {
+    margin-bottom: 0.95rem;
+  }
+
+  .control label {
+    font-size: 0.72rem;
+
+    margin-bottom: 0.4rem;
+
+    letter-spacing: 0.8px;
+  }
+
+  .control input {
+    font-size: 0.92rem;
+
+    padding: 0.78rem 0.85rem;
+
+    border-radius: 12px;
+  }
+}
+
+/* Very Small Phones */
+@media (max-width: 360px) {
+  .auth {
+    width: calc(100% - 0.7rem);
+
+    padding: 1rem;
+
+    margin: 1rem auto;
+
+    border-radius: 16px;
+  }
+
+  .control {
+    margin-bottom: 0.8rem;
+  }
+
+  .control label {
+    font-size: 0.68rem;
+  }
+
+  .control input {
+    padding: 0.72rem 0.8rem;
+
+    font-size: 0.88rem;
+
+    border-radius: 10px;
+  }
+}
+
+/* Landscape Phones */
+@media (max-height: 500px) and (orientation: landscape) {
+  .auth {
+    margin: 1rem auto;
+
+    padding: 1rem 1.2rem;
+  }
+
+  .control {
+    margin-bottom: 0.7rem;
+  }
+
+  .control input {
+    padding: 0.7rem 0.85rem;
+  }
+}

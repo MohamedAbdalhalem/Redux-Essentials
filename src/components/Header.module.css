@@ -1,0 +1,329 @@
+/* =========================
+   HEADER / NAVBAR
+========================= */
+
+.header {
+  width: 100%;
+
+  min-height: 5rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 1rem 6%;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: rgba(60, 0, 128, 0.85);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+  color: white;
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================
+   LOGO / TITLE
+========================= */
+
+.header h1,
+.header .logo {
+  margin: 0;
+
+  font-size: clamp(1.2rem, 2vw, 1.8rem);
+
+  font-weight: 800;
+
+  letter-spacing: 1px;
+
+  color: white;
+
+  white-space: nowrap;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.header nav {
+  display: flex;
+  align-items: center;
+}
+
+.header ul {
+  display: flex;
+  align-items: center;
+
+  gap: 1.5rem;
+
+  list-style: none;
+
+  margin: 0;
+  padding: 0;
+}
+
+.header li {
+  margin: 0;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+.header a {
+  position: relative;
+
+  text-decoration: none;
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 500;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.header a::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -6px;
+
+  width: 0%;
+  height: 2px;
+
+  background: #c084fc;
+
+  transition: width 0.3s ease;
+}
+
+.header a:hover,
+.header a:active {
+  color: #d8b4fe;
+}
+
+.header a:hover::after,
+.header a:active::after {
+  width: 100%;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.header button {
+  font-size: 1rem;
+  font-weight: 700;
+
+  padding: 0.75rem 1.4rem;
+
+  border: none;
+  border-radius: 14px;
+
+  background: linear-gradient(
+    135deg,
+    #ffcc00,
+    #ff9900
+  );
+
+  color: #2c2922;
+
+  box-shadow:
+    0 6px 16px rgba(255, 187, 0, 0.35);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+}
+
+.header button:hover,
+.header button:active {
+  transform: translateY(-2px);
+
+  filter: brightness(1.05);
+
+  box-shadow:
+    0 10px 24px rgba(255, 166, 0, 0.4);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .header {
+    padding: 1rem 4%;
+  }
+
+  .header ul {
+    gap: 1rem;
+  }
+
+  .header a {
+    font-size: 0.92rem;
+  }
+
+  .header button {
+    padding: 0.65rem 1rem;
+
+    font-size: 0.92rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 1rem;
+
+    padding: 1rem;
+  }
+
+  .header h1,
+  .header .logo {
+    text-align: center;
+
+    font-size: 1.4rem;
+  }
+
+  .header nav {
+    width: 100%;
+  }
+
+  .header ul {
+    width: 100%;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 0.8rem;
+  }
+
+  .header li {
+    width: 100%;
+  }
+
+  .header a {
+    display: block;
+
+    width: 100%;
+
+    text-align: center;
+
+    padding: 0.7rem 1rem;
+
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    font-size: 0.9rem;
+  }
+
+  .header a::after {
+    display: none;
+  }
+
+  .header button {
+    width: 100%;
+
+    margin: 0;
+
+    max-width: 100%;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 400px) {
+  .header {
+    padding: 0.85rem 0.7rem;
+  }
+
+  .header h1,
+  .header .logo {
+    font-size: 1.2rem;
+  }
+
+  .header ul {
+    gap: 0.6rem;
+  }
+
+  .header a {
+    font-size: 0.85rem;
+
+    padding: 0.65rem 0.8rem;
+  }
+
+  .header button {
+    font-size: 0.88rem;
+
+    padding: 0.7rem 0.9rem;
+
+    border-radius: 12px;
+  }
+}
+
+/* Very Small Devices */
+@media (max-width: 320px) {
+  .header {
+    padding: 0.7rem 0.5rem;
+  }
+
+  .header h1,
+  .header .logo {
+    font-size: 1rem;
+  }
+
+  .header a {
+    font-size: 0.8rem;
+
+    padding: 0.6rem;
+  }
+
+  .header button {
+    font-size: 0.82rem;
+
+    padding: 0.65rem 0.8rem;
+  }
+}
+
+/* Landscape Phones */
+@media (max-height: 500px) and (orientation: landscape) {
+  .header {
+    flex-direction: row;
+
+    align-items: center;
+
+    padding: 0.7rem 4%;
+  }
+
+  .header ul {
+    flex-direction: row;
+
+    flex-wrap: wrap;
+  }
+
+  .header li {
+    width: auto;
+  }
+
+  .header a {
+    padding: 0.5rem 0.8rem;
+  }
+}
