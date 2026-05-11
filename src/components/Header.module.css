@@ -77,22 +77,32 @@
    LINKS
 ========================= */
 
-.header a {
+.header button.navLink {
   position: relative;
 
-  text-decoration: none;
+  margin: 0;
+  padding: 0;
 
-  color: white;
-
+  font: inherit;
   font-size: 1rem;
   font-weight: 500;
+
+  color: white;
+  text-decoration: none;
+
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+
+  cursor: pointer;
 
   transition:
     color 0.3s ease,
     transform 0.3s ease;
 }
 
-.header a::after {
+.header button.navLink::after {
   content: "";
 
   position: absolute;
@@ -108,13 +118,17 @@
   transition: width 0.3s ease;
 }
 
-.header a:hover,
-.header a:active {
+.header button.navLink:hover,
+.header button.navLink:active {
   color: #d8b4fe;
+
+  transform: none;
+  filter: none;
+  box-shadow: none;
 }
 
-.header a:hover::after,
-.header a:active::after {
+.header button.navLink:hover::after,
+.header button.navLink:active::after {
   width: 100%;
 }
 
@@ -148,8 +162,8 @@
     filter 0.25s ease;
 }
 
-.header button:hover,
-.header button:active {
+.header button:not(.navLink):hover,
+.header button:not(.navLink):active {
   transform: translateY(-2px);
 
   filter: brightness(1.05);
@@ -172,7 +186,7 @@
     gap: 1rem;
   }
 
-  .header a {
+  .header button.navLink {
     font-size: 0.92rem;
   }
 
@@ -220,7 +234,7 @@
     width: 100%;
   }
 
-  .header a {
+  .header button.navLink {
     display: block;
 
     width: 100%;
@@ -236,7 +250,7 @@
     font-size: 0.9rem;
   }
 
-  .header a::after {
+  .header button.navLink::after {
     display: none;
   }
 
@@ -264,7 +278,7 @@
     gap: 0.6rem;
   }
 
-  .header a {
+  .header button.navLink {
     font-size: 0.85rem;
 
     padding: 0.65rem 0.8rem;
@@ -290,7 +304,7 @@
     font-size: 1rem;
   }
 
-  .header a {
+  .header button.navLink {
     font-size: 0.8rem;
 
     padding: 0.6rem;
@@ -323,7 +337,7 @@
     width: auto;
   }
 
-  .header a {
+  .header button.navLink {
     padding: 0.5rem 0.8rem;
   }
 }

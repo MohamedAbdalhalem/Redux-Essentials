@@ -16,10 +16,14 @@ const Header = () => {
           {isAuth && (
             <>
               <li>
-                <a href="#">My Products</a>
+                <button type="button" className={classes.navLink}>
+                  My Products
+                </button>
               </li>
               <li>
-                <a href="#">My Sales</a>
+                <button type="button" className={classes.navLink}>
+                  My Sales
+                </button>
               </li>
               <li>
                 <button onClick={handleSignOut}>Logout</button>
